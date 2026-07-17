@@ -1,10 +1,9 @@
-<?php include("connection.php") ?>
-<?php session_start() ?>
+<?php
+    include("connection.php");
+    session_start();
 
-<?php 
-if(isset($_GET['logout'])) {
-    session_destroy();
-    header("location: login.php");
-    exit();
-}
+    if(isset($_GET['logout'])){
+        session_destroy();
+        header("location:login.php");
+    }
 ?>

@@ -9429,7 +9429,7 @@ fieldset:disabled .btn {
     word-break: break-word !important
 }
 
-.text-primary {
+.text-danger {
     --bs-text-opacity: 1;
     color: rgba(var(--bs-primary-rgb), var(--bs-text-opacity)) !important
 }
@@ -9535,7 +9535,7 @@ fieldset:disabled .btn {
     --bs-text-opacity: 1
 }
 
-.text-primary-emphasis {
+.text-danger-emphasis {
     color: var(--bs-primary-text-emphasis) !important
 }
 
